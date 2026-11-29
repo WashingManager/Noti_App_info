@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T07:54:08.350Z",
+  "timestamp": "2026-11-29T16:47:29.180Z",
   "main": {
     "status": {
       "extinguishing": "N/A",
@@ -41,6 +41,22 @@
     }
   },
   "fireList": [
+    {
+      "startTime": "2026-11-29 22:41",
+      "endTime": "-",
+      "location": "경상남도 사천시 곤양면 흥사리",
+      "status": "진화중",
+      "level": "초기대응",
+      "detailUrl": "-"
+    },
+    {
+      "startTime": "2026-11-29 18:20",
+      "endTime": "2026-11-29 19:03",
+      "location": "경상북도 봉화군 소천면 서천리",
+      "status": "진화완료",
+      "level": "초기대응",
+      "detailUrl": "-"
+    },
     {
       "startTime": "2026-11-29 14:49",
       "endTime": "2026-11-29 15:22",
@@ -101,22 +117,6 @@
       "startTime": "2026-11-28 04:29",
       "endTime": "2026-11-28 06:50",
       "location": "경상북도 성주군 용암면 사곡리",
-      "status": "진화완료",
-      "level": "초기대응",
-      "detailUrl": "-"
-    },
-    {
-      "startTime": "2026-11-27 23:32",
-      "endTime": "2026-11-28 01:30",
-      "location": "세종특별자치시 세종시 전동면 노장리",
-      "status": "진화완료",
-      "level": "초기대응",
-      "detailUrl": "-"
-    },
-    {
-      "startTime": "2026-11-26 17:04",
-      "endTime": "2026-11-26 17:50",
-      "location": "충청남도 태안군 원북면 방갈리",
       "status": "진화완료",
       "level": "초기대응",
       "detailUrl": "-"
