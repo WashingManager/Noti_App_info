@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01T06:01:20.317Z",
+  "timestamp": "2026-12-02T02:04:43.403Z",
   "main": {
     "status": {
       "extinguishing": "N/A",
@@ -43,9 +43,9 @@
   "fireList": [
     {
       "startTime": "2026-12-01 12:55",
-      "endTime": "-",
+      "endTime": "2026-12-01 17:00",
       "location": "경상북도 경주시 강동면 다산리",
-      "status": "진화중",
+      "status": "진화완료",
       "level": "초기대응",
       "detailUrl": "-"
     },
@@ -61,6 +61,24 @@
   "resourceList": [
     {
       "id": "1",
+      "location": "경북 경주 강동 다산",
+      "startTime": "2026-12-01 12:55",
+      "endTime": "2026-12-01 21:10",
+      "resources": "헬기  26대   인력  370명   장비  182대",
+      "level": "초기 대응",
+      "detailUrl": "-"
+    },
+    {
+      "id": "2",
+      "location": "강원 강릉 성산 금산",
+      "startTime": "2026-12-01 03:09",
+      "endTime": "2026-12-01 10:05",
+      "resources": "헬기  0대   인력  0명   장비  0대",
+      "level": "산불 1단계",
+      "detailUrl": "-"
+    },
+    {
+      "id": "3",
       "location": "경남 사천 곤양 흥사",
       "startTime": "2026-11-29 22:41",
       "endTime": "2026-11-30 10:00",
@@ -69,7 +87,7 @@
       "detailUrl": "-"
     },
     {
-      "id": "2",
+      "id": "4",
       "location": "경북 봉화 소천 서천",
       "startTime": "2026-11-29 18:20",
       "endTime": "2026-11-29 19:53",
@@ -78,7 +96,7 @@
       "detailUrl": "-"
     },
     {
-      "id": "3",
+      "id": "5",
       "location": "세종 세종 전의 금사",
       "startTime": "2026-11-29 14:49",
       "endTime": "2026-11-29 15:36",
@@ -87,7 +105,7 @@
       "detailUrl": "-"
     },
     {
-      "id": "4",
+      "id": "6",
       "location": "경기 파주 법원 가야",
       "startTime": "2026-11-29 14:09",
       "endTime": "2026-11-29 15:52",
@@ -96,7 +114,7 @@
       "detailUrl": "-"
     },
     {
-      "id": "5",
+      "id": "7",
       "location": "경기 화성만세 남양 장전",
       "startTime": "2026-11-29 13:59",
       "endTime": "2026-11-29 15:15",
@@ -105,7 +123,7 @@
       "detailUrl": "-"
     },
     {
-      "id": "6",
+      "id": "8",
       "location": "경북 경주 양남 상라",
       "startTime": "2026-11-29 01:37",
       "endTime": "2026-11-29 12:27",
@@ -114,7 +132,7 @@
       "detailUrl": "-"
     },
     {
-      "id": "7",
+      "id": "9",
       "location": "인천 옹진 영흥 내",
       "startTime": "2026-11-28 22:50",
       "endTime": "2026-11-29 09:17",
@@ -123,29 +141,11 @@
       "detailUrl": "-"
     },
     {
-      "id": "8",
+      "id": "10",
       "location": "경기 광주  목현",
       "startTime": "2026-11-28 11:18",
       "endTime": "2026-11-28 12:14",
       "resources": "헬기  0대   인력  0명   장비  0대",
-      "level": "초기 대응",
-      "detailUrl": "-"
-    },
-    {
-      "id": "9",
-      "location": "강원 강릉 성산 위촌",
-      "startTime": "2026-11-28 09:10",
-      "endTime": "2026-11-28 11:00",
-      "resources": "헬기  2대   인력  63명   장비  18대",
-      "level": "초기 대응",
-      "detailUrl": "-"
-    },
-    {
-      "id": "10",
-      "location": "경북 성주 용암 사곡",
-      "startTime": "2026-11-28 04:29",
-      "endTime": "2026-11-28 08:56",
-      "resources": "헬기  0대   인력  158명   장비  31대",
       "level": "초기 대응",
       "detailUrl": "-"
     }
