@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T18:29:56.866Z",
+  "timestamp": "2026-12-10T07:52:15.851Z",
   "main": {
     "status": {
       "extinguishing": "N/A",
@@ -60,21 +60,93 @@
   ],
   "resourceList": [
     {
-      "id": "산불 진화자원 이력 목록이 없습니다.",
-      "location": "",
-      "startTime": "",
-      "endTime": "",
-      "resources": "",
-      "level": "",
+      "id": "1",
+      "location": "경북 경주 강동 다산",
+      "startTime": "2026-12-01 12:55",
+      "endTime": "2026-12-01 21:10",
+      "resources": "헬기  26대   인력  370명   장비  182대",
+      "level": "초기 대응",
       "detailUrl": "-"
     },
     {
-      "id": "산불 진화자원 이력 목록이 없습니다.",
-      "location": "",
-      "startTime": "",
-      "endTime": "",
-      "resources": "",
-      "level": "",
+      "id": "2",
+      "location": "강원 강릉 성산 금산",
+      "startTime": "2026-12-01 03:09",
+      "endTime": "2026-12-03 09:00",
+      "resources": "헬기  18대   인력  1,850명   장비  262대",
+      "level": "산불 1단계",
+      "detailUrl": "-"
+    },
+    {
+      "id": "3",
+      "location": "경남 사천 곤양 봉계",
+      "startTime": "2026-11-29 22:41",
+      "endTime": "2026-11-30 10:01",
+      "resources": "헬기  4대   인력  132명   장비  127대",
+      "level": "초기 대응",
+      "detailUrl": "-"
+    },
+    {
+      "id": "4",
+      "location": "경북 봉화 소천 서천",
+      "startTime": "2026-11-29 18:20",
+      "endTime": "2026-11-29 19:53",
+      "resources": "헬기  0대   인력  101명   장비  34대",
+      "level": "초기 대응",
+      "detailUrl": "-"
+    },
+    {
+      "id": "5",
+      "location": "세종 세종 전의 금사",
+      "startTime": "2026-11-29 14:49",
+      "endTime": "2026-11-29 15:36",
+      "resources": "헬기  1대   인력  46명   장비  30대",
+      "level": "초기 대응",
+      "detailUrl": "-"
+    },
+    {
+      "id": "6",
+      "location": "경기 파주 법원 가야",
+      "startTime": "2026-11-29 14:09",
+      "endTime": "2026-11-29 15:52",
+      "resources": "헬기  1대   인력  26명   장비  23대",
+      "level": "초기 대응",
+      "detailUrl": "-"
+    },
+    {
+      "id": "7",
+      "location": "경기 화성만세 남양 장전",
+      "startTime": "2026-11-29 13:59",
+      "endTime": "2026-11-29 17:14",
+      "resources": "헬기  4대   인력  84명   장비  20대",
+      "level": "초기 대응",
+      "detailUrl": "-"
+    },
+    {
+      "id": "8",
+      "location": "경북 경주 양남 상라",
+      "startTime": "2026-11-29 01:37",
+      "endTime": "2026-11-29 12:27",
+      "resources": "헬기  15대   인력  329명   장비  122대",
+      "level": "초기 대응",
+      "detailUrl": "-"
+    },
+    {
+      "id": "9",
+      "location": "인천 옹진 영흥 내",
+      "startTime": "2026-11-28 22:50",
+      "endTime": "2026-11-29 09:17",
+      "resources": "헬기  2대   인력  298명   장비  50대",
+      "level": "초기 대응",
+      "detailUrl": "-"
+    },
+    {
+      "id": "10",
+      "location": "경기 광주  목현",
+      "startTime": "2026-11-28 11:18",
+      "endTime": "2026-11-28 19:00",
+      "resources": "헬기  4대   인력  141명   장비  61대",
+      "level": "초기 대응",
       "detailUrl": "-"
     }
   ],
