@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T23:30:01.622Z",
+  "timestamp": "2026-12-31T03:50:31.150Z",
   "main": {
     "status": {
       "extinguishing": "N/A",
@@ -41,6 +41,14 @@
     }
   },
   "fireList": [
+    {
+      "startTime": "2026-12-31 09:40",
+      "endTime": "2026-12-31 09:55",
+      "location": "강원특별자치도 양양군 현북면 하광정리",
+      "status": "진화완료",
+      "level": "초기대응",
+      "detailUrl": "-"
+    },
     {
       "startTime": "2026-12-29 15:50",
       "endTime": "2026-12-29 16:31",
@@ -121,7 +129,7 @@
       "startTime": "2026-12-29 15:50",
       "endTime": "2026-12-29 16:31",
       "resources": "헬기  0대   인력  58명   장비  29대",
-      "level": "-",
+      "level": "초기 대응",
       "detailUrl": "-"
     },
     {
