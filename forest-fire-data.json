@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T03:50:31.150Z",
+  "timestamp": "2026-12-31T11:47:47.077Z",
   "main": {
     "status": {
       "extinguishing": "N/A",
@@ -41,6 +41,14 @@
     }
   },
   "fireList": [
+    {
+      "startTime": "2026-12-31 14:39",
+      "endTime": "2026-12-31 15:16",
+      "location": "부산광역시 강서구 성북동",
+      "status": "진화완료",
+      "level": "초기대응",
+      "detailUrl": "-"
+    },
     {
       "startTime": "2026-12-31 09:40",
       "endTime": "2026-12-31 09:55",
@@ -112,14 +120,6 @@
       "status": "진화완료",
       "level": "초기대응",
       "detailUrl": "-"
-    },
-    {
-      "startTime": "2026-12-01 03:09",
-      "endTime": "2026-12-01 10:05",
-      "location": "강원특별자치도 강릉시 성산면 금산리",
-      "status": "진화완료",
-      "level": "1단계",
-      "detailUrl": "-"
     }
   ],
   "resourceList": [
@@ -136,8 +136,8 @@
       "id": "2",
       "location": "경기 남양주 별내 광전",
       "startTime": "2026-12-26 14:44",
-      "endTime": "2026-12-26 15:10",
-      "resources": "헬기  0대   인력  0명   장비  0대",
+      "endTime": "2026-12-26 15:40",
+      "resources": "헬기  0대   인력  33명   장비  13대",
       "level": "초기 대응",
       "detailUrl": "-"
     },
