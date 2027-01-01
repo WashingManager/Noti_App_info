@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T19:13:07.787Z",
+  "timestamp": "2027-01-01T00:47:36.583Z",
   "main": {
     "status": {
       "extinguishing": "N/A",
@@ -42,81 +42,17 @@
   },
   "fireList": [
     {
-      "startTime": "2026-12-31 14:39",
-      "endTime": "2026-12-31 15:16",
-      "location": "부산광역시 강서구 성북동",
+      "startTime": "2027-01-01 08:19",
+      "endTime": "2027-01-01 09:14",
+      "location": "경상남도 의령군 궁류면 운계리",
       "status": "진화완료",
       "level": "초기대응",
       "detailUrl": "-"
     },
     {
-      "startTime": "2026-12-31 09:40",
-      "endTime": "2026-12-31 09:55",
-      "location": "강원특별자치도 양양군 현북면 하광정리",
-      "status": "진화완료",
-      "level": "초기대응",
-      "detailUrl": "-"
-    },
-    {
-      "startTime": "2026-12-29 15:50",
-      "endTime": "2026-12-29 16:31",
-      "location": "인천광역시 영종구 운서동",
-      "status": "진화완료",
-      "level": "초기대응",
-      "detailUrl": "-"
-    },
-    {
-      "startTime": "2026-12-26 14:44",
-      "endTime": "2026-12-26 15:10",
-      "location": "경기도 남양주시 별내면 광전리",
-      "status": "진화완료",
-      "level": "초기대응",
-      "detailUrl": "-"
-    },
-    {
-      "startTime": "2026-12-26 13:57",
-      "endTime": "2026-12-26 14:56",
-      "location": "부산광역시 기장군 철마면 고촌리",
-      "status": "진화완료",
-      "level": "초기대응",
-      "detailUrl": "-"
-    },
-    {
-      "startTime": "2026-12-26 06:04",
-      "endTime": "2026-12-26 06:50",
-      "location": "경기도 과천시 문원동",
-      "status": "진화완료",
-      "level": "초기대응",
-      "detailUrl": "-"
-    },
-    {
-      "startTime": "2026-12-22 14:47",
-      "endTime": "2026-12-22 15:12",
-      "location": "세종특별자치시 세종시 연기면 수산리",
-      "status": "진화완료",
-      "level": "초기대응",
-      "detailUrl": "-"
-    },
-    {
-      "startTime": "2026-12-21 15:31",
-      "endTime": "2026-12-21 16:41",
-      "location": "충청남도 금산군 제원면 신안리",
-      "status": "진화완료",
-      "level": "초기대응",
-      "detailUrl": "-"
-    },
-    {
-      "startTime": "2026-12-20 20:11",
-      "endTime": "2026-12-20 22:12",
-      "location": "전남광주통합특별시 보성군 회천면 천포리",
-      "status": "진화완료",
-      "level": "초기대응",
-      "detailUrl": "-"
-    },
-    {
-      "startTime": "2026-12-01 12:55",
-      "endTime": "2026-12-01 17:00",
-      "location": "경상북도 경주시 강동면 다산리",
+      "startTime": "2027-01-01 01:52",
+      "endTime": "2027-01-01 03:10",
+      "location": "강원특별자치도 양양군 현남면 인구리",
       "status": "진화완료",
       "level": "초기대응",
       "detailUrl": "-"
@@ -124,93 +60,21 @@
   ],
   "resourceList": [
     {
-      "id": "1",
-      "location": "인천 영종  운서",
-      "startTime": "2026-12-29 15:50",
-      "endTime": "2026-12-29 16:31",
-      "resources": "헬기  0대   인력  58명   장비  29대",
-      "level": "초기 대응",
+      "id": "산불 진화자원 이력 목록이 없습니다.",
+      "location": "",
+      "startTime": "",
+      "endTime": "",
+      "resources": "",
+      "level": "",
       "detailUrl": "-"
     },
     {
-      "id": "2",
-      "location": "경기 남양주 별내 광전",
-      "startTime": "2026-12-26 14:44",
-      "endTime": "2026-12-26 15:40",
-      "resources": "헬기  0대   인력  33명   장비  13대",
-      "level": "초기 대응",
-      "detailUrl": "-"
-    },
-    {
-      "id": "3",
-      "location": "부산 기장 철마 고촌",
-      "startTime": "2026-12-26 13:57",
-      "endTime": "2026-12-26 15:19",
-      "resources": "헬기  4대   인력  106명   장비  22대",
-      "level": "초기 대응",
-      "detailUrl": "-"
-    },
-    {
-      "id": "4",
-      "location": "경기 과천  문원",
-      "startTime": "2026-12-26 06:04",
-      "endTime": "2026-12-26 06:50",
-      "resources": "헬기  0대   인력  0명   장비  0대",
-      "level": "초기 대응",
-      "detailUrl": "-"
-    },
-    {
-      "id": "5",
-      "location": "세종 세종 연기 수산",
-      "startTime": "2026-12-22 14:47",
-      "endTime": "2026-12-22 15:12",
-      "resources": "헬기  0대   인력  26명   장비  37대",
-      "level": "초기 대응",
-      "detailUrl": "-"
-    },
-    {
-      "id": "6",
-      "location": "충남 금산 제원 신안",
-      "startTime": "2026-12-21 15:31",
-      "endTime": "2026-12-21 16:41",
-      "resources": "헬기  0대   인력  0명   장비  0대",
-      "level": "초기 대응",
-      "detailUrl": "-"
-    },
-    {
-      "id": "7",
-      "location": "전남광주 보성 회천 천포",
-      "startTime": "2026-12-20 20:11",
-      "endTime": "2026-12-20 22:12",
-      "resources": "헬기  0대   인력  0명   장비  0대",
-      "level": "초기 대응",
-      "detailUrl": "-"
-    },
-    {
-      "id": "8",
-      "location": "경북 경주 강동 다산",
-      "startTime": "2026-12-01 12:55",
-      "endTime": "2026-12-01 21:10",
-      "resources": "헬기  26대   인력  370명   장비  182대",
-      "level": "초기 대응",
-      "detailUrl": "-"
-    },
-    {
-      "id": "9",
-      "location": "강원 강릉 성산 금산",
-      "startTime": "2026-12-01 03:09",
-      "endTime": "2026-12-03 09:00",
-      "resources": "헬기  18대   인력  1,850명   장비  262대",
-      "level": "산불 1단계",
-      "detailUrl": "-"
-    },
-    {
-      "id": "10",
-      "location": "경남 사천 곤양 봉계",
-      "startTime": "2026-11-29 22:41",
-      "endTime": "2026-11-30 10:01",
-      "resources": "헬기  4대   인력  132명   장비  127대",
-      "level": "초기 대응",
+      "id": "산불 진화자원 이력 목록이 없습니다.",
+      "location": "",
+      "startTime": "",
+      "endTime": "",
+      "resources": "",
+      "level": "",
       "detailUrl": "-"
     }
   ],
